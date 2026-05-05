@@ -1,0 +1,91 @@
+*{
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+}
+body{
+    background: #f4f6f9;
+    display: flex;
+    height: 100vh;
+    text-align: center;
+    justify-content: center;
+    align-items: center;
+}
+
+#registrationform{
+    background-color: whitesmoke;
+    padding: 5px 10px;
+    border-radius: 15px;
+    width: 350px;
+    border: 1px solid black;
+}
+#registrationform label{
+display: block;
+margin-top: 15px;
+color: #333;
+}
+#registrationform input{
+    width: 100%;
+    padding: 6px;
+    margin-top: 10px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    outline: none;
+}
+ 
+#registrationform input:focus{
+    border-color: green;
+}
+
+#registrationform button{
+    width: 100%;
+    padding: 7px;
+    margin-top: 20px;
+    border: none;
+    background-color: aqua;
+    color: black;
+    border-radius: 7px;
+    cursor: pointer;
+}
+#registrationform button:hover {
+    background-color:plum;
+}
+.error{
+display: none;
+background-color: rgb(238, 151, 151);
+color: red;
+padding: 10px;
+border-radius: 7px;
+}
+/* loading-overlay */
+.loading-overlay{
+    display: none;
+    position: fixed;
+    top: o;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.336);
+    z-index: 1000;
+    align-items: center;
+    justify-content: center;
+}
+.loading-overlay.active{
+    display: flex;
+}
+.spinner{
+    border-color: 5px solid white;
+    border-top: 5px solid aqua;
+    border-radius: 50%;
+    width: 40px;
+    height: 40px;
+    animation: spin 5s linear infinite;
+    z-index: 3000;
+
+}
+
+@keyframes spin{
+    0%{transform: rotate(0deg);}
+    100%{transform: rotate(360deg);}
+}
+

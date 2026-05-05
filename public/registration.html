@@ -1,0 +1,40 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registration</title>
+
+    <link rel="stylesheet" href="reg.css">
+</head>
+<body>
+
+    <div id="loading-overlay" class="loading-overlay">Please wait...
+        <div class="spinner"></div>
+    </div>
+
+<form id="registrationform">
+    <div class="error" id="formerror"></div>
+    <label for="username">Username</label> 
+<input type="text" id="name" placeholder="name">
+
+<label for="phonenumber">Phonenumber</label>
+<input type="number" id="phonenumber" placeholder="phonenumber">
+
+<label for="email">Email</label>
+<input type="text" id="email" placeholder="email">
+
+<label for="registrationnumber">Registrationnumber</label>
+<input type="number" id="registrationnumber" placeholder="registrationnumber">
+
+
+<button type="submit" id="registrationbtn">Submit</button><br>
+
+</form>
+
+
+
+<!-- <script src="validation.js"></script> -->
+<script src="registration.js"></script>
+</body>
+
+</html>
