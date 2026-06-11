@@ -13,9 +13,10 @@
   "dependencies": {
     "body-parser": "^2.2.2",
     "cors": "^2.8.6",
+    "dotenv": "^17.4.2",
     "express": "^5.2.1",
     "http": "^0.0.1-security",
-    "mysql2": "^3.22.3",
+    "mysql2": "^3.22.5",
     "path": "^0.12.7",
     "router": "^2.2.0"
   }
