@@ -29,7 +29,9 @@ router.get('/image', (req,res) => {
     res.sendFile(path.join(__dirname, '..', 'public', 'image.html'));
 });
 
-
+router.get('/dashboard2', (req,res) => {
+    res.sendFile(path.join(__dirname, '..', 'public', 'dashboard2.html'));
+});
 
 
 

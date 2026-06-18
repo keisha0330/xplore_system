@@ -10,21 +10,21 @@ router.post('/registration', async (req, res) => {
            
     try {
     
-//     // Validate phonenumber id
-//       const validatephonenumber = `SELECT * FROM users WHERE phonenumber = ?`;
-//       const [contactResults] = await pool.promise().execute(validateContact, [contact]);
+    // Validate phonenumber id
+      const validatephonenumber = `SELECT * FROM students_table WHERE Phonenumber = ?`;
+      const [contactResults] = await pool.promise().execute( validatephonenumber, [phonenumber]);
   
-//       if (contactResults.length > 0) {
-//         return res.status(400).json({ error: 'Phone number already registered.' });
-//       }
+      if (contactResults.length > 0) {
+        return res.status(400).json({ error: 'Phone number already registered.' });
+      }
 
-//       // Check if the email already exists
-//       const validateEmail = `SELECT * FROM users WHERE email = ?`;
-//       const [emailResults] = await pool.promise().execute(validateEmail, [email]);
+      // Check if the email already exists
+      const validateEmail = `SELECT * FROM students_table WHERE Email = ?`;
+      const [emailResults] = await pool.promise().execute(validateEmail, [email]);
   
-//       if (emailResults.length > 0) {
-//         return res.status(400).json({ error: 'Email already registered.' });
-//       }
+      if (emailResults.length > 0) {
+        return res.status(400).json({ error: 'Email already registered.' });
+      }
   
        
 //       // Hash the password

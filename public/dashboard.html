@@ -3,7 +3,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
-<link rel="stylesheet" href="home.css">
+<link rel="stylesheet" href="dash.css">
 
 </head>
 
@@ -12,14 +12,144 @@
         <div class="logo">Faith Shop</div>
         <div class="menu-toggle" id="menu-toggle">☰</div>
         <div class="nav-links" id="nav-links">
-            <a href="#">Home</a>
-            <a href="#">Contact</a>
-            <a href="#">About</a>
-            <a href="#">Services</a>
+            <a href="home.html">Home</a>
+            <a href="reviews">Login</a>
+            <a href="price">Registration</a>
+            <a href="stock">Signup</a>
+            <a href="sales">dashboard</a>
+
         </div>
     </nav>
-
-
+    <!DOCTYPE html>
+    <html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Faith Shop</title>
+        <link rel="stylesheet" href="project.css" />
+    </ead>
+    
+    <body>
+    
+        <!-- <! HEADER xplore projects -->
+        <header class="header">
+            <nav class="navbar">
+                <div class="logo">
+                    <h1>John's <span>Shop</span></h1>
+                </div>
+    
+                <div class="nav-links">
+                    <a href="/home">Home</a>
+                     <a href="#dashboard.html">Dashboard</a>
+                    <a href="#about">About</a>
+                    <a href="#projects">Projects</a>
+                    <a href="#contact">Contact</a>
+                    <a href="/login">Login</a>
+                    <a href="/reg">Register</a>
+                </div>
+            </nav>
+            </header>
+    
+        <!-- HERO SECTION -->
+        <section class="hero" id="home">
+            <div class="hero-content">
+                <h2>Welcome to  <span id="username"></span>shop
+                    <!-- <p>Email: <span id="email"></span></p></h2> -->
+                <p>
+                    We create modern digital experiences for businesses and individuals.
+                </p>
+    
+                <a href="#projects" class="btn">Explore Projects</a>
+                <button onclick="logout()">Logout</button>
+            </div>
+        </section>
+    
+        <!-- ABOUT SECTION -->
+        <section class="about" id="about">
+            <h2>About Me</h2>
+    
+            <p>
+                I am Faith welcome to my channel.
+            
+            </p>
+        </section>
+    
+        <!-- PROJECTS SECTION -->
+        <section class="projects" id="projects">
+            <h2>Projects</h2>
+    
+            <div class="project-container">
+    
+                <div class="project-card">
+                    <h3>Employee Management System</h3>
+                    <p>
+                        A system that manages employee records and daily duties
+                        based on company positions.
+                    </p>
+                </div>
+    
+                <div class="project-card">
+                    <h3>Portfolio Website</h3>
+                    <p>
+                        A responsive portfolio website built using
+                        HTML, CSS, and JavaScript.
+                    </p>
+                </div>
+    
+                <div class="project-card">
+                    <h3>Weather App</h3>
+                    <p>
+                        A weather application that fetches real-time weather data.
+                    </p>
+                </div>
+    
+            </div>
+        </section>
+    
+        <!-- CONTACT SECTION -->
+        <section class="contact" id="contact">
+            <h2>Contact Me</h2>
+    
+            <p>📞 Phone: +252-790412025</p>
+            <p>📧 Email: faithmumo925@gmail.com</p>
+        </section>
+    
+        <!-- FOOTER -->
+        <footer class="footer">
+            <p>© 2026 Faith. All Rights Reserved.</p>
+            </footer>
+        
+            <script>
+                async function loadProfile() {
+                  try {
+                    const res = await fetch('/profile');
+                    const data = await res.json();
+            
+                    if (!res.ok) {
+                      window.location.href = '/login';
+                      return;
+                    }
+            
+                    document.getElementById('username').innerText = data.username;
+                    document.getElementById('email').innerText = data.email;
+            
+                  } catch (err) {
+                    console.log(err);
+                  }
+                }
+            
+                loadProfile();
+            
+                async function logout() {
+                  await fetch('/logout'); // optional route (see below)
+                  window.location.href = '/login';
+                }
+              </script>
+    </body>
+    </html> 
+    
+    
+     
     
 
 <script src = "script2.js"></script>

@@ -13,6 +13,7 @@ const { error } = require("console");
 const PageRoutes = require('./routes/pages');
 const regRoutes = require('./routes/registration');
 const router = require("./routes/pages");
+const loginRoutes = require('./routes/login');
 
 const app = express();
 const server = require('http').createServer(app);
@@ -27,6 +28,8 @@ app.use(express.static(path.join(__dirname, 'public')));
 
 app.use(PageRoutes);
 app.use(regRoutes);
+app.use(loginRoutes);
+
 
 
 

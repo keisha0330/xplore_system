@@ -36,8 +36,8 @@ document.getElementById('registrationform').addEventListener('submit', async fun
         // alert('registration successfull')
         alert(result.message);
 
-        }else{ 'registration failed'
-    
+        }else{ 
+            alert(result.error);
         } 
 
     }catch(error){
